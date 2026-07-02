@@ -155,6 +155,7 @@ import Radio from './machine/radio.jsx'
 import Checkbox from './machine/checkbox.jsx'
 import Multiplecheckbox from './machine/multiplecheckbox.jsx'
 import Inputform from './assets/form/inputform.jsx'
+import Control from './machine/control.jsx'
 
 const App = () => {
   return (
@@ -165,7 +166,8 @@ const App = () => {
       {/* <Radio/>
       <Checkbox/> */}
       {/* <Multiplecheckbox/> */}
-      <Inputform/>
+      {/* <Inputform/> */}
+      <Control/>
     </div>
   )
 }
